@@ -15,8 +15,8 @@
   fonts.packages = with pkgs; [
     nerd-fonts.symbols-only
     nerd-fonts.fira-code
+    nerd-fonts.lilex
     nerd-fonts.jetbrains-mono
-    jetbrains-mono
     inter
     lilex
   ];
@@ -26,10 +26,5 @@
     libraries = with pkgs; [
       icu
     ];
-  };
-
-  programs.thunar = {
-    enable = true;
-    plugins = with pkgs; [ thunar-archive-plugin ];
   };
 }
