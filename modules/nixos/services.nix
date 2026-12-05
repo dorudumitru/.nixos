@@ -21,5 +21,7 @@
       enable = true;
       nssmdns4 = true;
     };
+
+    flatpak.enable = true;
   };
 }

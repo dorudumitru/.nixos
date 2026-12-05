@@ -29,7 +29,7 @@ in
     codex
     delta
     docker
-    dysk
+    duf
     eza
     fastfetch
     fd
@@ -82,8 +82,8 @@ in
     zathura
     zip
 
-    # not in nixpkgs yet (PR nixpkgs#363992 still open)
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.nuvio.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     (pkgs.writeShellApplication {
       name = "ns";

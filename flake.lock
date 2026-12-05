@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795878858,
-        "narHash": "sha256-t1kXHLgHVOVpLwJSSyWSxOYGsSI7Ku+j9XhqpgFFAsc=",
+        "lastModified": 1796394352,
+        "narHash": "sha256-XQAYu6GU1AgMYbISFXzC05a6Xs/4KdUnJJ6cBIypmec=",
         "owner": "duxlabs-dev",
         "repo": "dux-plugin-registry",
-        "rev": "5ecbc5197e939a68c9be106d0540c6647eea2fce",
+        "rev": "3c28a800a47f4998b495917deb7d19ce3b27c040",
         "type": "github"
       },
       "original": {
@@ -27,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795827905,
-        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+        "lastModified": 1796401240,
+        "narHash": "sha256-glxniXYcE4w6t5i0SSfl2iRT1iNcT6n4J52KEZayFDA=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+        "rev": "d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c",
         "type": "github"
       },
       "original": {
@@ -42,16 +42,54 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk=",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "lastModified": 1796087880,
+        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
         "ref": "nixos-unstable",
         "type": "indirect"
+      }
+    },
+    "nixpkgs-x86_64-darwin": {
+      "locked": {
+        "lastModified": 1796327253,
+        "narHash": "sha256-1DHFSf2dQ2ABvHKJupCZqobT5W9bkb7DhniJHME5o6Q=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "fc11a332bbf07e63dae2b3c12b70c03dd2bf3cec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-26.05-darwin",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nuvio": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "nixpkgs-x86_64-darwin": "nixpkgs-x86_64-darwin"
+      },
+      "locked": {
+        "lastModified": 1793198144,
+        "narHash": "sha256-zxDf4wAaSOTWrArOcjZX8BUqBf7CzVeHy5ark70r6Nk=",
+        "owner": "adamcolwell",
+        "repo": "NuvioDesktop",
+        "rev": "88e35634d86df0ee20dbc61eae6d9798792607fb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "adamcolwell",
+        "ref": "Dev",
+        "repo": "NuvioDesktop",
+        "type": "github"
       }
     },
     "oniri": {
@@ -61,11 +99,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795594099,
-        "narHash": "sha256-sPEQiuTY9RoSX0paDQxlS0/74Clf4dvZVQWwtaGYBv0=",
+        "lastModified": 1795965928,
+        "narHash": "sha256-cFyjLzpSJ5FqH5Y0j5jK1ajUJEs8Gm5dqzoDN0fEKaE=",
         "owner": "Antiz96",
         "repo": "oniri",
-        "rev": "a30083da4763f790732d90d4c8aca03f0e2fac0c",
+        "rev": "11cd996734541c23fc81ba4b8a8754061c6663a8",
         "type": "github"
       },
       "original": {
@@ -79,6 +117,7 @@
         "dms-plugin-registry": "dms-plugin-registry",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
+        "nuvio": "nuvio",
         "oniri": "oniri",
         "zen-browser": "zen-browser"
       }
@@ -90,11 +129,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795091293,
-        "narHash": "sha256-JUkgT0FFtwFTNjn+bA9AljIUNHnBm09XBMEy1Sb4Zvo=",
+        "lastModified": 1796050398,
+        "narHash": "sha256-6UScNUdrmCbWPHxJwKEn1/WqkbwHlRTWxAjHaEs4EnY=",
         "owner": "youwen5",
         "repo": "zen-browser-flake",
-        "rev": "dda00955fd67d2ff9975eafc78fef5f1e41c3b44",
+        "rev": "d977f6f84ea96047a42ec6d9371725b401dfe856",
         "type": "github"
       },
       "original": {

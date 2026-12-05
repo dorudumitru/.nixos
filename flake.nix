@@ -23,6 +23,11 @@
       url = "github:youwen5/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    nuvio = {
+      url = "github:adamcolwell/NuvioDesktop/Dev";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
