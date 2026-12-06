@@ -9,10 +9,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    dms-plugin-registry = {
-      url = "github:duxlabs-dev/dux-plugin-registry";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # dms-plugin-registry = {
+    #   url = "github:duxlabs-dev/dux-plugin-registry";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
     oniri = {
       url = "github:Antiz96/oniri";
