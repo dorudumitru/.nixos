@@ -1,25 +1,5 @@
 {
   "nodes": {
-    "dms-plugin-registry": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796783939,
-        "narHash": "sha256-u34ONQ/ZgRewsE/S1DxcbBPh/jeT1UB/93u5h0i2FlQ=",
-        "owner": "duxlabs-dev",
-        "repo": "dux-plugin-registry",
-        "rev": "c9823a8bfd53e36f136442f5d93288802983b6ac",
-        "type": "github"
-      },
-      "original": {
-        "owner": "duxlabs-dev",
-        "repo": "dux-plugin-registry",
-        "type": "github"
-      }
-    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -92,34 +72,55 @@
         "type": "github"
       }
     },
-    "oniri": {
+    "root": {
+      "inputs": {
+        "home-manager": "home-manager",
+        "nixpkgs": "nixpkgs",
+        "nuvio": "nuvio",
+        "umbriel": "umbriel",
+        "zen-browser": "zen-browser"
+      }
+    },
+    "umbriel": {
       "inputs": {
         "nixpkgs": [
+          "nixpkgs"
+        ],
+        "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
+      },
+      "locked": {
+        "lastModified": 1796965642,
+        "narHash": "sha256-9pEILrYlmzP9Jx2+HVpLQY9aGn7QB4weEDyTUBspTtI=",
+        "owner": "noctalia-dev",
+        "repo": "umbriel",
+        "rev": "c11876453ff379ff13d19bcaef02ce205c0003cc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "umbriel",
+        "type": "github"
+      }
+    },
+    "xdg-desktop-portal-umbriel": {
+      "inputs": {
+        "nixpkgs": [
+          "umbriel",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1795965928,
-        "narHash": "sha256-cFyjLzpSJ5FqH5Y0j5jK1ajUJEs8Gm5dqzoDN0fEKaE=",
-        "owner": "Antiz96",
-        "repo": "oniri",
-        "rev": "11cd996734541c23fc81ba4b8a8754061c6663a8",
+        "lastModified": 1796737064,
+        "narHash": "sha256-j74BuybejIxsnURWtjN0Ja6hZTaa3dRNfVlPfgvVl0g=",
+        "owner": "noctalia-dev",
+        "repo": "xdg-desktop-portal-umbriel",
+        "rev": "605ae52badf5895c9c7d9fc577fb152f2aed5896",
         "type": "github"
       },
       "original": {
-        "owner": "Antiz96",
-        "repo": "oniri",
+        "owner": "noctalia-dev",
+        "repo": "xdg-desktop-portal-umbriel",
         "type": "github"
-      }
-    },
-    "root": {
-      "inputs": {
-        "dms-plugin-registry": "dms-plugin-registry",
-        "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs",
-        "nuvio": "nuvio",
-        "oniri": "oniri",
-        "zen-browser": "zen-browser"
       }
     },
     "zen-browser": {

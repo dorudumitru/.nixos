@@ -25,6 +25,7 @@ in
     btop
     bubblewrap
     claude-code
+    clang-tools
     cliamp
     codex
     delta

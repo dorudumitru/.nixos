@@ -19,6 +19,7 @@
     nerd-fonts.jetbrains-mono
     inter
     lilex
+    jetbrains-mono
   ];
 
   programs.nix-ld = {

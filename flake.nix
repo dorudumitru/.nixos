@@ -9,15 +9,20 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    dms-plugin-registry = {
-      url = "github:duxlabs-dev/dux-plugin-registry";
+    # dms-plugin-registry = {
+    #   url = "github:duxlabs-dev/dux-plugin-registry";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
+
+    umbriel = {
+      url = "github:noctalia-dev/umbriel";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    oniri = {
-      url = "github:Antiz96/oniri";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # oniri = {
+    #   url = "github:Antiz96/oniri";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
     zen-browser = {
       url = "github:youwen5/zen-browser-flake";

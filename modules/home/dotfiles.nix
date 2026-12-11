@@ -19,7 +19,7 @@ let
     ".config/btop" = "config/btop";
     ".config/Code/User/keybindings.json" = "config/Code/User/keybindings.json";
     ".config/Code/User/settings.json" = "config/Code/User/settings.json";
-    ".config/DankMaterialShell" = "config/DankMaterialShell";
+    # ".config/DankMaterialShell" = "config/DankMaterialShell";
     ".config/delta" = "config/delta";
     ".config/eza" = "config/eza";
     ".config/fsh" = "config/fsh";
@@ -39,9 +39,11 @@ let
     ".local/bin/unzip-and-open" = "localbin/uao/unzip-and-open";
     ".local/bin/zmk-battery.py" = "localbin/zb/zmk-battery.py";
 
-    ".config/niri/config.kdl" = "niri/config.kdl";
+    ".config/umbriel/config.toml" = "umbriel/config.toml";
+
+    # ".config/niri/config.kdl" = "niri/config.kdl";
     # ".config/niri/noctalia" = "niri/noctalia";
-    ".config/niri/dms" = "niri/dms";
+    # ".config/niri/dms" = "niri/dms";
     # ".config/hypr/hyprland.lua" = "hypr/hyprland.lua";
     # ".config/hypr/dms" = "hypr/dms";
   };
