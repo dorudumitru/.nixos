@@ -9,11 +9,11 @@ let
   # Get the hash: nix store prefetch-file --hash-type sha256 <url>
   # TODO: comment this override and the two `idea-2026_3` usages below
   # once nixpkgs unstable ships jetbrains.idea >= 2026.3
-  idea-2026_3 = pkgs.jetbrains.idea.overrideAttrs (_: rec {
-    version = "2026.3.0.1";
+  idea-2026_3 = pkgs.intellij-idea.overrideAttrs (_: rec {
+    version = "2026.3.1";
     src = pkgs.fetchurl {
       url = "https://download.jetbrains.com/idea/idea-${version}.tar.gz";
-      hash = "sha256-3vhpzAEJJz9aFErGacc5Ap6b1ReNE3ITuNFSmMAFWFg=";
+      hash = "sha256-TH0mvZJB4Yj2pBnCLSLOCFEP0KdpSJVzYmmHvtFepPU=";
     };
   });
 in
@@ -24,10 +24,10 @@ in
     bitwarden-desktop # needs to be started with --enable-features=UseOzonePlatform --ozone-platform=wayland to fix pixelated/blurred font
     btop
     bubblewrap
+    caligula
     claude-code
     clang-tools
     cliamp
-    codex
     delta
     docker
     duf
@@ -83,6 +83,7 @@ in
     zathura
     zip
 
+    inputs.codex-cli-nix.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.nuvio.packages.${pkgs.stdenv.hostPlatform.system}.default
 
